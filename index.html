@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Array Tasks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <h1>JavaScript Array Tasks</h1>
+      <p>Practice adding, removing, searching, filtering and sorting array items.</p>
+    </header>
+
+    <section class="task-card" aria-labelledby="todo-title">
+      <h2 id="todo-title">1. To-Do List Manager</h2>
+      <div class="controls">
+        <input id="taskInput" type="text" placeholder="Enter a task" aria-label="Enter a task">
+        <button id="addTaskBtn">Add Task</button>
+        <button id="clearTasksBtn" class="secondary">Clear All</button>
+      </div>
+      <ul id="taskList" class="task-list"></ul>
+      <p id="todoMessage" class="message" aria-live="polite"></p>
+    </section>
+
+    <section class="task-card" aria-labelledby="marks-title">
+      <h2 id="marks-title">2. Student Marks Calculator</h2>
+      <div class="controls">
+        <input id="markInput" type="number" min="0" max="100" placeholder="Enter a mark" aria-label="Enter a mark">
+        <button id="addMarkBtn">Add Mark</button>
+        <button id="calculateBtn">Calculate</button>
+        <button id="resetMarksBtn" class="secondary">Reset</button>
+      </div>
+      <p id="marksMessage" class="message" aria-live="polite"></p>
+      <div id="marksResults" class="results" aria-live="polite">
+        <p>Add marks and click Calculate to see the results.</p>
+      </div>
+    </section>
+
+    <section class="task-card" aria-labelledby="search-title">
+      <h2 id="search-title">3. Search in an Array</h2>
+      <p class="hint">Search the predefined array: <span id="searchArrayText"></span></p>
+      <div class="controls">
+        <input id="searchInput" type="text" placeholder="Enter a name or value" aria-label="Search array">
+        <button id="searchBtn">Search</button>
+      </div>
+      <div id="searchResults" class="search-results" aria-live="polite"></div>
+    </section>
+
+    <section class="task-card" aria-labelledby="filter-title">
+      <h2 id="filter-title">4. Filter Even and Odd Numbers</h2>
+      <div class="controls">
+        <input id="numberInput" type="number" step="1" placeholder="Enter a whole number" aria-label="Enter a whole number">
+        <button id="addNumberBtn">Add Number</button>
+      </div>
+      <p id="numberMessage" class="message" aria-live="polite"></p>
+      <div class="array-panel">
+        <h3>Original Array</h3>
+        <div id="originalNumbers" class="number-list"></div>
+      </div>
+      <div class="two-columns">
+        <div class="array-panel even-panel">
+          <h3>Even Numbers</h3>
+          <div id="evenNumbers" class="number-list">Click "Show Even" to display.</div>
+        </div>
+        <div class="array-panel odd-panel">
+          <h3>Odd Numbers</h3>
+          <div id="oddNumbers" class="number-list">Click "Show Odd" to display.</div>
+        </div>
+      </div>
+      <div class="controls button-row">
+        <button id="showEvenBtn" class="success">Show Even</button>
+        <button id="showOddBtn" class="warning">Show Odd</button>
+        <button id="clearNumbersBtn" class="danger">Clear</button>
+      </div>
+    </section>
+
+    <section class="task-card" aria-labelledby="sort-title">
+      <h2 id="sort-title">5. Sort Names Alphabetically</h2>
+      <div class="controls">
+        <input id="nameInput" type="text" placeholder="Enter a name" aria-label="Enter a name">
+        <button id="addNameBtn">Add Name</button>
+        <button id="sortNamesBtn">Sort</button>
+        <button id="resetNamesBtn" class="secondary">Reset</button>
+      </div>
+      <div id="namesList" class="names-list" aria-live="polite"></div>
+      <p id="namesMessage" class="message" aria-live="polite"></p>
+    </section>
+
+    <footer>Made with HTML, CSS and JavaScript</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
